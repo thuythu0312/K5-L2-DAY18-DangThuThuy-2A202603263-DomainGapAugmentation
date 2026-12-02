@@ -1,0 +1,85 @@
+{
+  "name": "hist100",
+  "protocol": 2,
+  "seed": 0,
+  "config": {
+    "note": "Giữ lật ngang và thêm ảnh CARLA được đổi phân bố màu để xem mô hình có nhận ra vật thể tốt hơn trên ảnh thật không.",
+    "real": 1,
+    "synth": {
+      "count": 100
+    },
+    "augment": {
+      "fliplr": 0.5
+    },
+    "offline": {
+      "copies": 1,
+      "apply_to": "synth",
+      "style": "hist"
+    },
+    "iterations": 400,
+    "imgsz": 480,
+    "freeze": 10
+  },
+  "train_images": {
+    "real": 30,
+    "synth": 100,
+    "augmented": 100
+  },
+  "device": "0",
+  "train_seconds": 70,
+  "labels": "81995174f6aa",
+  "metrics": {
+    "test_real": {
+      "person": {
+        "support": 27,
+        "tp": 8,
+        "fp": 7,
+        "ap50": 38.9,
+        "recall": 29.6,
+        "precision": 53.3
+      },
+      "car": {
+        "support": 107,
+        "tp": 63,
+        "fp": 24,
+        "ap50": 67.1,
+        "recall": 58.9,
+        "precision": 72.4
+      },
+      "all": {
+        "support": 134,
+        "tp": 71,
+        "fp": 31,
+        "ap50": 53.0,
+        "recall": 53.0,
+        "precision": 69.6
+      }
+    },
+    "test_synth": {
+      "person": {
+        "support": 26,
+        "tp": 24,
+        "fp": 1,
+        "ap50": 99.5,
+        "recall": 92.3,
+        "precision": 96.0
+      },
+      "car": {
+        "support": 22,
+        "tp": 22,
+        "fp": 0,
+        "ap50": 100.0,
+        "recall": 100.0,
+        "precision": 100.0
+      },
+      "all": {
+        "support": 48,
+        "tp": 46,
+        "fp": 1,
+        "ap50": 99.8,
+        "recall": 95.8,
+        "precision": 97.9
+      }
+    }
+  }
+}

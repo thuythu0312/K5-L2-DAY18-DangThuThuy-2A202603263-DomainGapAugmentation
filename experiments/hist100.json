@@ -1,0 +1,18 @@
+{
+  "note": "Giữ lật ngang và thêm ảnh CARLA được đổi phân bố màu để xem mô hình có nhận ra vật thể tốt hơn trên ảnh thật không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "fliplr": 0.5
+  },
+  "offline": {
+    "copies": 1,
+    "apply_to": "synth",
+    "style": "hist"
+  },
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}

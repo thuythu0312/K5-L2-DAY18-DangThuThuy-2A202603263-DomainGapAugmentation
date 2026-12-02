@@ -1,0 +1,12 @@
+{
+  "note": "Giảm số ảnh CARLA xuống 100 để xem tỷ lệ ảnh thật cao hơn có giúp mô hình nhận diện cảnh thật không.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {},
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
